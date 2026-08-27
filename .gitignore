@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python environment
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model/checkpoint files
+*.pt
+*.pth
+*.ckpt
+
+# Temporary/generated files
+tmp/
+temp/
+outputs/
+
+# PPO training outputs
+ppo_agent_phase3/checkpoints/
+ppo_agent_phase3/eval_logs/
+ppo_agent_phase3/eval_monitor/
+ppo_agent_phase3/logs/
+ppo_agent_phase3/tensorboard/
+
+ppo_agent_phase4/checkpoints/
+ppo_agent_phase4/eval_logs/
+ppo_agent_phase4/eval_monitor/
+ppo_agent_phase4/logs/
+ppo_agent_phase4/tensorboard/
